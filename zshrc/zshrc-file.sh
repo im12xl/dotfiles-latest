@@ -32,3 +32,11 @@ if [ "$OS" = 'Mac' ]; then
 elif [ "$OS" = 'Linux' ]; then
   source ~/github/dotfiles-latest/zshrc/zshrc-linux.sh
 fi
+export PATH="$HOME/.local/bin:$PATH"
+
+# bun completions
+[ -s "/Users/coachg/.bun/_bun" ] && source "/Users/coachg/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"

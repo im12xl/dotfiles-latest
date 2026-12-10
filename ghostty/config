@@ -313,6 +313,17 @@ background-opacity = 0.78
 # doing so.
 background-blur = true
 
+#the following is from GitHub
+theme = catppuccin-mocha
+font-size = 19
+background-blur-radius = 20
+mouse-hide-while-typing = true
+window-decoration = true
+# keybind = global:cmd+/=toggle_quick_terminal
+window-decoration = false
+macos-option-as-alt = true
+# background-opacity = 0.7
+# background-blur-radius = 20 
 # The opacity level (opposite of transparency) of an unfocused split.
 # Unfocused splits by default are slightly faded out to make it easier to see
 # which split is focused. To disable this feature, set this value to 1.
@@ -323,3 +334,4 @@ background-blur = true
 # on. A value outside of the range 0.15 to 1 will be clamped to the nearest
 # valid value.
 unfocused-split-opacity = 0.7
+
