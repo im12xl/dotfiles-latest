@@ -318,7 +318,6 @@ theme = catppuccin-mocha
 font-size = 19
 background-blur-radius = 20
 mouse-hide-while-typing = true
-window-decoration = true
 # keybind = global:cmd+/=toggle_quick_terminal
 window-decoration = false
 macos-option-as-alt = true
