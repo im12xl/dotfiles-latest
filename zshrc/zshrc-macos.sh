@@ -497,11 +497,15 @@ fi
 # https://github.com/ajeetdsouza/zoxide
 # https://github.com/skywind3000/z.lua
 if command -v zoxide &>/dev/null; then
-  eval "$(zoxide init zsh)"
+  # --cmd cd makes zoxide define cd/cdi itself (instead of alias cd='z'),
+  # which avoids the "zoxide: detected a possible configuration issue" warning
+  eval "$(zoxide init zsh --cmd cd)"
+  # Claude Code runs commands from a shell snapshot that keeps the cd function
+  # but not zoxide's hooks, which triggers the doctor warning there only
+  [[ -n "$CLAUDECODE" ]] && export _ZO_DOCTOR=0
 
-  alias cd='z'
   # Alias below is same as 'cd -', takes to the previous directory
-  alias cdd='z -'
+  alias cdd='cd -'
 
   #Since I migrated from z.lua, I can import my data
   # zoxide import --from=z "$HOME/.zlua" --merge
